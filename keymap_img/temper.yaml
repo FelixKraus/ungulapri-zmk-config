@@ -1,5 +1,25 @@
 layout: {zmk_keyboard: temper}
 layers:
   default:
-  - [Q, W, F, P, B, A, R, S, T, G]
-  - [Z, X, C, D, V, ESC, ↹, SPACE]
+  - [Q, W, E, R, T, Y, U, I, O, P]
+  - - A
+    - S
+    - D
+    - F
+    - G
+    - H
+    - J
+    - K
+    - L
+    - {t: ;, s: ':'}
+  - - Z
+    - X
+    - C
+    - V
+    - B
+    - N
+    - M
+    - {t: ',', s: <}
+    - {t: ., s: '>'}
+    - /
+  - ['1', '2', '3', '4', '5', '6']
